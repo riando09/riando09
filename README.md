@@ -48,9 +48,12 @@
   <img src="https://img.shields.io/badge/FiveM-F40552?logo=fivem&logoColor=white&style=flat-square" alt="FiveM" />
 </p>
 
-## 📊 Stats
+## 🖥️ Mon setup
 
-<p align="center">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=riando09&show_icons=true&theme=tokyonight&hide_border=true" alt="Stats GitHub" />
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=riando09&layout=compact&theme=tokyonight&hide_border=true" alt="Langages" />
-</p>
+| | |
+|---|---|
+| **PC** | Ryzen 7 5800X3D · Radeon RX 7900 GRE · Windows |
+| **Homelab** | Cluster Proxmox, conteneurs LXC & Docker |
+| **Réseau** | MikroTik · Pi-hole · Home Assistant |
+
+<p align="center"><i>Toujours partant pour échanger sur l'infra, l'auto-hébergement ou le dev FiveM 🤝</i></p>
